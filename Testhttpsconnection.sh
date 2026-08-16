@@ -1,0 +1,2 @@
+logname
+uname -a
